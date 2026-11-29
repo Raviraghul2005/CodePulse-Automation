@@ -1,11 +1,11 @@
 {
     "streak_history": {
-        "combined_streak": 3,
+        "combined_streak": 4,
         "max_streak": 5,
-        "last_active_date": "2026-11-29",
-        "github_streak": 3,
+        "last_active_date": "2026-11-30",
+        "github_streak": 4,
         "github_max_streak": 5,
-        "github_last_active_date": "2026-11-29",
+        "github_last_active_date": "2026-11-30",
         "leetcode_streak": 0,
         "leetcode_max_streak": 1,
         "leetcode_last_active_date": "2026-05-27"
@@ -1159,11 +1159,17 @@
         },
         "2026-11-28": {
             "active": true,
-            "github_commits": 3,
+            "github_commits": 9,
             "leetcode_submissions": 0,
             "leetcode_solved_total": 1
         },
         "2026-11-29": {
+            "active": true,
+            "github_commits": 18,
+            "leetcode_submissions": 0,
+            "leetcode_solved_total": 1
+        },
+        "2026-11-30": {
             "active": false,
             "github_commits": 0,
             "leetcode_submissions": 0,
